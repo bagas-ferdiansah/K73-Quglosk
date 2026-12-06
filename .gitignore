@@ -1,0 +1,11 @@
+# macOS system files
+.DS_Store
+._*
+
+# Backup and temporary files
+*~
+*.bak
+*.tmp
+
+# Glyphs backups
+*.glyphs~
